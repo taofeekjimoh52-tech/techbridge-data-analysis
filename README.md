@@ -1,40 +1,24 @@
-# TechBridge Excel Data Analysis Project
+## Project Work
 
-## Project Overview
-This project involved analyzing a dataset using Microsoft Excel to identify patterns, trends, and meaningful insights through data cleaning, analytical formulas, and visualization.
+### 1. Data Cleaning
+- Inspected the dataset for data quality issues.
+- Cleaned and prepared the data for analysis.
+- Organized the data into a structured format suitable for Excel analysis.
 
-## Tools Used
-- Microsoft Excel
-- Excel formulas
-- Data cleaning and transformation
-- Data visualization
+### 2. Data Analysis
+- Used Excel formulas, including SUM and other summary functions, to analyze the cleaned dataset.
+- Compared results across categories and countries.
+- Calculated key metrics to identify patterns and differences.
 
-## Project Objectives
-- Prepare and organize the dataset for analysis
-- Explore patterns and trends within the data
-- Compare relevant categories and performance indicators
-- Generate evidence-based insights from the analysis
-
-## Analysis
-The project involved cleaning and examining the dataset, applying Excel formulas to calculate key metrics, and comparing results across relevant categories.
-
-## Key Findings
-The analysis revealed meaningful differences across the categories examined and provided insights supported by the dataset.
+### 3. Insights
+- Examined the results of the analysis to identify meaningful patterns.
+- Used numerical evidence to support findings.
+- Prepared a summary of discoveries from the dataset.
 
 ## Skills Demonstrated
-- Data cleaning
-- Excel formulas and functions
-- Data analysis
-- Comparative analysis
-- Insight generation
-- Analytical reporting
-
-## Project Files
-The Excel workbook containing the data analysis is available in this repository.
-
-## Author
-**Taofeek Jimoh**
-
-Biology Researcher | Data Analyst | AI Training & Evaluation
-
-[GitHub Profile](https://github.com/taofeekjimoh52-tech)
+- Microsoft Excel
+- Data Cleaning
+- Formula-Based Analysis
+- Data Summarization
+- Analytical Thinking
+- Insight Generation/taofeekjimoh52-tech)
